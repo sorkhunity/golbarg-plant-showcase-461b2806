@@ -27,7 +27,7 @@ export function PlantCard() {
             </div>
             <div>
               <span className="text-xs font-medium text-[#8FA99B] tracking-wider uppercase block">نمایشگاه گیاهان</span>
-              <h1 className="text-2xl font-black tracking-tight text-[#2E5A44]">گلبرگ</h1>
+              <h1 className="text-2xl font-black tracking-tight text-[#2E5A44]">گلبرگ آزمایشی</h1>
             </div>
           </div>
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#8FA99B]/20 text-[#2E5A44]">
