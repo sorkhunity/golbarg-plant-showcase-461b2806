@@ -1,2 +1,8 @@
-# golbarg-plant-showcase-461b2806
-Golbarg Plant Showcase — built with Sorkh.app
+# Golbarg Plant Showcase
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
